@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Play free indoor games, sharpen your skills with practical Ludo, Chess, Carrom and Sudoku guides, and take on the Viviwin Color Reflex mini-game.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Viviwin Official — Play. Practice. Progress.">
+  <meta property="og:description" content="Your home for free indoor games, thoughtful strategy guides, friendly skill challenges and community updates.">
+  <meta property="og:site_name" content="Viviwin Official">
+  <title>Viviwin Official | Free Indoor Games &amp; Strategy Guides</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080b12'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='sans-serif' font-size='42' font-weight='700' fill='%2362f4e3'%3EV%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Viviwin Official",
+    "description": "A friendly hub for free indoor games, skill-building strategy guides and community updates.",
+    "inLanguage": "en",
+    "genre": "Casual games and skill-based entertainment"
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b12;
+      --panel: #101520;
+      --panel-soft: #131a27;
+      --line: rgba(173, 197, 226, .12);
+      --muted: #9aa8bb;
+      --text: #f3f6fb;
+      --cyan: #62f4e3;
+      --gold: #f4c66b;
+      --font-body: "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-display: "Space Grotesk", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 82% 4%, rgba(19, 84, 99, .17), transparent 32rem),
+        radial-gradient(ellipse at 5% 28%, rgba(46, 53, 101, .12), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.6 var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+    .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: var(--cyan); font-size: .73rem; font-weight: 700;
+      letter-spacing: .16em; text-transform: uppercase;
+    }
+    .eyebrow::before { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); content: ""; box-shadow: 0 0 12px var(--cyan); }
+    .section { padding: 88px 0; }
+    .section-heading { max-width: 610px; margin-bottom: 34px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.045em; }
+    h2 { margin: 13px 0 10px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; }
+    .section-heading p, .muted { color: var(--muted); }
+
+    .site-header {
+      position: sticky; z-index: 20; top: 0;
+      border-bottom: 1px solid rgba(173, 197, 226, .08);
+      background: rgba(8, 11, 18, .82); backdrop-filter: blur(18px);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font: 700 1.15rem var(--font-display); letter-spacing: -.04em; }
+    .brand-mark {
+      display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid rgba(98, 244, 227, .48);
+      border-radius: 11px; color: var(--cyan); background: rgba(98, 244, 227, .08);
+      font: 700 1rem var(--font-display); box-shadow: inset 0 0 18px rgba(98, 244, 227, .08);
+    }
+    .brand span:last-child span { color: var(--cyan); }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.5vw, 32px); margin-left: auto; }
+    .nav-links a { color: #b7c1d0; font-size: .88rem; transition: color .2s ease; }
+    .nav-links a:hover { color: var(--cyan); }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 19px;
+      border: 1px solid transparent; border-radius: 10px; cursor: pointer; font-size: .88rem; font-weight: 700;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: #06120f; background: var(--cyan); box-shadow: 0 8px 26px rgba(98, 244, 227, .16); }
+    .button-primary:hover { box-shadow: 0 10px 32px rgba(98, 244, 227, .28); }
+    .button-quiet { color: var(--text); border-color: var(--line); background: rgba(255,255,255,.025); }
+    .nav-cta { min-height: 40px; padding-inline: 14px; font-size: .8rem; }
+
+    .hero { position: relative; overflow: hidden; padding: 78px 0 86px; }
+    .hero::after {
+      position: absolute; z-index: -1; top: 20px; right: -200px; width: 600px; height: 600px;
+      border: 1px solid rgba(98,244,227,.08); border-radius: 50%; content: "";
+      box-shadow: 0 0 0 55px rgba(98,244,227,.018), 0 0 0 110px rgba(98,244,227,.014);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 48px; }
+    .hero-copy { max-width: 580px; }
+    .hero h1 { margin: 18px 0; font-size: clamp(3rem, 7vw, 5.3rem); line-height: .99; }
+    .hero h1 span { color: var(--cyan); }
+    .hero-copy > p { max-width: 490px; margin-bottom: 28px; color: #a7b3c5; font-size: 1.06rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-notes { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 27px; color: #a5b1c2; font-size: .78rem; }
+    .hero-notes span::before { margin-right: 7px; color: var(--gold); content: "✦"; }
+    .hero-art {
+      position: relative; min-height: 390px; display: grid; place-items: center; overflow: hidden;
+      border: 1px solid rgba(155, 183, 215, .14); border-radius: 26px;
+      background: linear-gradient(145deg, rgba(20,30,44,.95), rgba(11,16,26,.84));
+      box-shadow: 0 28px 80px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.04);
+    }
+    .hero-art::before { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(98,244,227,.13), transparent 47%); content: ""; }
+    .board-wrap { position: relative; width: min(270px, 72%); aspect-ratio: 1; transform: rotate(-7deg); }
+    .board {
+      position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr);
+      padding: 14px; gap: 9px; border: 1px solid rgba(98,244,227,.38); border-radius: 27px;
+      background: rgba(11,18,29,.8); box-shadow: 0 0 45px rgba(98,244,227,.12), inset 0 0 40px rgba(98,244,227,.05);
+    }
+    .board-cell { display: grid; place-items: center; border: 1px solid rgba(182,202,227,.11); border-radius: 13px; background: rgba(255,255,255,.025); color: var(--cyan); font: 600 2.3rem var(--font-display); }
+    .board-cell:nth-child(2), .board-cell:nth-child(6) { color: var(--gold); }
+    .float-tag {
+      position: absolute; display: flex; align-items: center; gap: 10px; padding: 11px 14px;
+      border: 1px solid rgba(181,201,228,.14); border-radius: 12px; background: rgba(15,22,33,.88);
+      box-shadow: 0 12px 30px rgba(0,0,0,.24); font-size: .76rem; font-weight: 600;
+    }
+    .float-tag strong { display: block; color: var(--text); }
+    .float-tag small { color: var(--muted); font-size: .66rem; }
+    .tag-one { top: 19%; left: 7%; }.tag-two { right: 6%; bottom: 20%; }
+    .tag-icon { display: grid; width: 33px; height: 33px; place-items: center; border-radius: 10px; background: rgba(98,244,227,.1); color: var(--cyan); }
+    .online-dot { width: 7px; height: 7px; border-radius: 50%; background: #79e7a5; box-shadow: 0 0 10px #79e7a5; }
+
+    .games-section { border-top: 1px solid rgba(173,197,226,.06); background: linear-gradient(180deg, rgba(12,17,26,.56), rgba(8,11,18,0)); }
+    .games-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .game-card {
+      position: relative; min-height: 250px; display: flex; flex-direction: column; align-items: flex-start;
+      padding: 22px; overflow: hidden; border: 1px solid var(--line); border-radius: 17px;
+      background: linear-gradient(145deg, rgba(21,29,42,.92), rgba(13,18,27,.91)); transition: transform .2s ease, border-color .2s ease;
+    }
+    .game-card:hover { transform: translateY(-5px); border-color: rgba(98,244,227,.36); }
+    .game-card::after { position: absolute; top: -55px; right: -50px; width: 140px; height: 140px; border-radius: 50%; background: var(--glow, rgba(98,244,227,.07)); filter: blur(3px); content: ""; }
+    .game-icon { position: relative; z-index: 1; display: grid; width: 49px; height: 49px; place-items: center; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; background: rgba(255,255,255,.045); font-size: 1.55rem; }
+    .game-card h3 { margin: 17px 0 5px; font-size: 1.18rem; }
+    .game-card p { margin-bottom: 16px; color: var(--muted); font-size: .83rem; }
+    .text-link { margin-top: auto; padding: 0; border: 0; background: none; color: var(--cyan); cursor: pointer; font-size: .79rem; font-weight: 700; }
+    .text-link:hover { color: #b2fff6; }
+
+    .mini-section { position: relative; }
+    .mini-grid { display: grid; grid-template-columns: .82fr 1.18fr; align-items: center; gap: 44px; }
+    .mini-copy h2 { max-width: 420px; }
+    .mini-copy > p { color: var(--muted); }
+    .feature-list { display: grid; gap: 12px; margin: 23px 0 0; padding: 0; list-style: none; color: #c1ccda; font-size: .88rem; }
+    .feature-list li::before { margin-right: 10px; color: var(--cyan); content: "✓"; font-weight: 700; }
+    .reflex-card {
+      padding: clamp(20px, 4vw, 34px); border: 1px solid rgba(98,244,227,.17); border-radius: 20px;
+      background: linear-gradient(145deg, rgba(18,28,40,.96), rgba(12,17,27,.96));
+      box-shadow: 0 22px 65px rgba(0,0,0,.2), inset 0 1px rgba(255,255,255,.035);
+    }
+    .game-topline { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+    .game-topline h3 { margin: 0; font-size: 1.12rem; }
+    .mode-pill { padding: 5px 9px; border: 1px solid rgba(244,198,107,.2); border-radius: 99px; background: rgba(244,198,107,.07); color: var(--gold); font-size: .67rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .stats { display: flex; gap: 26px; margin: 22px 0 15px; }
+    .stat-label { display: block; color: var(--muted); font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; }
+    .stat-value { display: block; margin-top: 2px; font: 600 1.48rem var(--font-display); }
+    .stat-value.score { color: var(--cyan); }
+    .reflex-zone {
+      width: 100%; min-height: 170px; display: grid; place-items: center; padding: 22px;
+      border: 1px solid rgba(255,255,255,.08); border-radius: 14px; background: #171d2a;
+      color: #c9d2e0; cursor: pointer; text-align: center; transition: background .2s, color .2s, box-shadow .2s;
+    }
+    .reflex-zone .zone-message { font: 600 clamp(1.05rem, 3vw, 1.45rem) var(--font-display); }
+    .reflex-zone .zone-hint { display: block; margin-top: 7px; color: #94a1b4; font: 400 .78rem var(--font-body); }
+    .reflex-zone.waiting { background: #47252d; color: #ffb5bb; }
+    .reflex-zone.go { background: #0c524d; color: #aafff4; box-shadow: inset 0 0 45px rgba(98,244,227,.12), 0 0 24px rgba(98,244,227,.1); }
+    .reflex-zone.go .zone-hint { color: #b8e4de; }
+    .game-controls { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 15px; }
+    .game-note { color: var(--muted); font-size: .75rem; }
+    .game-controls .button { min-height: 40px; padding-inline: 15px; font-size: .8rem; }
+
+    .leaderboard-section { border-top: 1px solid rgba(173,197,226,.07); border-bottom: 1px solid rgba(173,197,226,.07); background: rgba(14,19,29,.58); }
+    .leaderboard-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: rgba(16,21,32,.8); }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 16px 21px; border-bottom: 1px solid rgba(173,197,226,.08); white-space: nowrap; }
+    th { color: #8796aa; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; }
+    td { color: #d7dfeb; font-size: .88rem; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: rgba(255,255,255,.018); }
+    .rank { color: var(--gold); font: 600 1rem var(--font-display); }
+    .player { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+    .avatar { display: grid; width: 30px; height: 30px; place-items: center; border-radius: 50%; background: rgba(98,244,227,.11); color: var(--cyan); font-size: .7rem; }
+    .points { color: var(--cyan); font-weight: 700; }
+    .board-note { margin: 14px 0 0; color: #8390a3; font-size: .75rem; }
+
+    .faq-list { display: grid; gap: 11px; max-width: 800px; }
+    details { border: 1px solid var(--line); border-radius: 13px; background: rgba(17,23,34,.78); }
+    summary { position: relative; padding: 18px 48px 18px 20px; cursor: pointer; font-weight: 600; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { position: absolute; top: 50%; right: 20px; color: var(--cyan); content: "+"; font: 400 1.4rem var(--font-display); transform: translateY(-50%); }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 0; padding: 0 20px 19px; color: var(--muted); font-size: .88rem; }
+
+    footer { padding: 30px 0; border-top: 1px solid rgba(173,197,226,.08); background: rgba(6,9,15,.72); }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-brand { font: 700 .95rem var(--font-display); }
+    .footer-brand span { color: var(--cyan); }
+    .footer-disclaimer, .copyright { margin: 4px 0 0; color: #8794a7; font-size: .74rem; }
+    .footer-right { color: #8794a7; font-size: .74rem; text-align: right; }
+    dialog {
+      width: min(480px, calc(100% - 32px)); padding: 0; overflow: hidden; border: 1px solid rgba(98,244,227,.2);
+      border-radius: 18px; background: #111824; color: var(--text); box-shadow: 0 30px 100px rgba(0,0,0,.6);
+    }
+    dialog::backdrop { background: rgba(3,6,11,.76); backdrop-filter: blur(5px); }
+    .dialog-inner { padding: 27px; }
+    .dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+    .dialog-head h2 { margin: 5px 0 0; font-size: 1.7rem; }
+    .dialog-close { width: 35px; height: 35px; border: 1px solid var(--line); border-radius: 9px; background: rgba(255,255,255,.04); color: var(--text); cursor: pointer; font-size: 1.2rem; }
+    .dialog-inner > p { margin: 20px 0 12px; color: #b2bdcc; font-size: .9rem; }
+    .guide-list { margin: 0; padding-left: 20px; color: #d3dce8; font-size: .86rem; }
+    .guide-list li { padding: 6px 0 6px 4px; }
+    .guide-list li::marker { color: var(--cyan); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    @media (max-width: 850px) {
+      .hero-grid { gap: 28px; }.games-grid { grid-template-columns: repeat(2, 1fr); }
+      .mini-grid { grid-template-columns: 1fr; gap: 30px; }.mini-copy { max-width: 620px; }
+    }
+    @media (max-width: 650px) {
+      .container { width: min(100% - 32px, 520px); }
+      .nav { min-height: 66px; flex-wrap: wrap; gap: 0 14px; padding-block: 10px; }
+      .brand { font-size: 1.03rem; }.brand-mark { width: 32px; height: 32px; }
+      .nav-cta { min-height: 36px; padding-inline: 10px; font-size: .72rem; }
+      .nav-links { order: 3; width: 100%; justify-content: space-between; gap: 12px; margin: 8px 0 0; }
+      .nav-links a { font-size: .76rem; }
+      html { scroll-padding-top: 110px; }
+      .hero { padding: 56px 0 60px; }.hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero h1 { max-width: 500px; font-size: clamp(3rem, 13vw, 4.5rem); }
+      .hero-art { min-height: 300px; }.board-wrap { width: min(220px, 66%); }
+      .tag-one { top: 13%; left: 4%; }.tag-two { right: 4%; bottom: 13%; }
+      .section { padding: 65px 0; }.games-grid { gap: 11px; }.game-card { min-height: 230px; padding: 17px; }
+      .game-card h3 { margin-top: 14px; }.game-card p { font-size: .77rem; }
+      .footer-row { align-items: flex-start; flex-direction: column; }.footer-right { text-align: left; }
+      th, td { padding: 14px 16px; }
+    }
+    @media (max-width: 390px) {
+      .nav-links { gap: 8px; }.nav-links a { font-size: .7rem; }.nav-cta { font-size: .68rem; }
+      .hero-notes { gap: 10px; font-size: .72rem; }.game-card { padding: 14px; }
+      .game-card h3 { font-size: 1.05rem; }.game-card p { font-size: .73rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Viviwin Official home"><span class="brand-mark" aria-hidden="true">V</span><span>Vivi<span>win</span></span></a>
+      <div class="nav-links">
+        <a href="#games">Games</a>
+        <a href="#mini-game">Mini-Game</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a class="button button-primary nav-cta" href="#YOUR_APP_LINK_HERE" rel="nofollow sponsored noopener">Launch Official App <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <span class="eyebrow">Your indoor gaming hub</span>
+          <h1>Play. Practice.<br><span>Progress.</span></h1>
+          <p>Good games bring people together. Find your next favorite, pick up a few smart strategies, and keep the fun going with the Viviwin community.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#games">Explore the games <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#mini-game">Try the mini-game <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-notes"><span>Free-to-play guides</span><span>Skill-first fun</span><span>Made for game night</span></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative neon game board illustration">
+          <div class="board-wrap" aria-hidden="true">
+            <div class="board">
+              <span class="board-cell">✦</span><span class="board-cell">⌘</span><span class="board-cell">✧</span>
+              <span class="board-cell">◇</span><span class="board-cell">V</span><span class="board-cell">◈</span>
+              <span class="board-cell">✧</span><span class="board-cell">⌘</span><span class="board-cell">✦</span>
+            </div>
+          </div>
+          <div class="float-tag tag-one"><span class="tag-icon">♟</span><span><strong>Make your next move</strong><small>Every game is a new challenge</small></span></div>
+          <div class="float-tag tag-two"><span class="online-dot"></span><span><strong>Good games, good company</strong><small>Play at your own pace</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section games-section" id="games">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Pick your kind of play</span>
+          <h2>Classic games, fresh ideas.</h2>
+          <p>From thoughtful moves to a little friendly competition, there’s a seat at the table for everyone.</p>
+        </div>
+        <div class="games-grid">
+          <article class="game-card" style="--glow:rgba(255,116,124,.12)">
+            <span class="game-icon" aria-hidden="true">🎲</span>
+            <h3>Ludo</h3>
+            <p>Plan your routes, protect your tokens, and enjoy the twists along the way.</p>
+            <button class="text-link" type="button" data-guide="ludo">Read Strategy Guide <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="game-card" style="--glow:rgba(98,244,227,.1)">
+            <span class="game-icon" aria-hidden="true">♞</span>
+            <h3>Chess</h3>
+            <p>Build your opening, spot possibilities, and think one move ahead.</p>
+            <button class="text-link" type="button" data-guide="chess">Read Strategy Guide <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="game-card" style="--glow:rgba(244,198,107,.1)">
+            <span class="game-icon" aria-hidden="true">◎</span>
+            <h3>Carrom</h3>
+            <p>Practice your aim, master gentle rebounds, and line up each shot.</p>
+            <button class="text-link" type="button" data-guide="carrom">Read Strategy Guide <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="game-card" style="--glow:rgba(169,135,255,.11)">
+            <span class="game-icon" aria-hidden="true">▦</span>
+            <h3>Sudoku</h3>
+            <p>Slow down, look for patterns, and let each small deduction add up.</p>
+            <button class="text-link" type="button" data-guide="sudoku">Read Strategy Guide <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mini-section" id="mini-game">
+      <div class="mini-grid container">
+        <div class="mini-copy">
+          <span class="eyebrow">A quick skill break</span>
+          <h2>Ready, set, react.</h2>
+          <p>Take on Color Reflex: wait for the signal, then tap as quickly as you can. You have 20 seconds to see how many clean reactions you can score.</p>
+          <ul class="feature-list">
+            <li>One-tap play, right in your browser</li>
+            <li>No sign-up, download, or special equipment</li>
+            <li>Just a quick test of focus and timing</li>
+          </ul>
+        </div>
+        <div class="reflex-card">
+          <div class="game-topline"><h3>Color Reflex</h3><span class="mode-pill">20-second challenge</span></div>
+          <div class="stats" aria-live="polite">
+            <div><span class="stat-label">Score</span><span class="stat-value score" id="score">0</span></div>
+            <div><span class="stat-label">Time left</span><span class="stat-value" id="time">20s</span></div>
+          </div>
+          <button type="button" class="reflex-zone" id="reflex-zone" aria-label="Reaction game area">
+            <span><span class="zone-message" id="zone-message">Ready when you are</span><span class="zone-hint" id="zone-hint">Press start to begin your 20-second round</span></span>
+          </button>
+          <div class="game-controls">
+            <span class="game-note" id="game-status" aria-live="polite">Wait for the color to change before tapping.</span>
+            <button class="button button-primary" type="button" id="start-game">Start game</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section leaderboard-section" id="leaderboard">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Friendly community spotlight</span>
+          <h2>Weekly skill leaderboard.</h2>
+          <p>A sample snapshot celebrating practice, patience, and a little friendly competition.</p>
+        </div>
+        <div class="leaderboard-wrap">
+          <table>
+            <caption class="sr-only">Sample weekly indoor games leaderboard</caption>
+            <thead><tr><th scope="col">Rank</th><th scope="col">Player</th><th scope="col">Favorite game</th><th scope="col">Skill points</th></tr></thead>
+            <tbody>
+              <tr><td class="rank">01</td><td><span class="player"><span class="avatar">AM</span>Aarav M.</span></td><td>Chess</td><td class="points">2,480</td></tr>
+              <tr><td class="rank">02</td><td><span class="player"><span class="avatar">SK</span>Siya K.</span></td><td>Carrom</td><td class="points">2,315</td></tr>
+              <tr><td class="rank">03</td><td><span class="player"><span class="avatar">RV</span>Rohan V.</span></td><td>Ludo</td><td class="points">2,190</td></tr>
+              <tr><td class="rank">04</td><td><span class="player"><span class="avatar">IA</span>Inaaya A.</span></td><td>Sudoku</td><td class="points">2,075</td></tr>
+              <tr><td class="rank">05</td><td><span class="player"><span class="avatar">DK</span>Dev K.</span></td><td>Chess</td><td class="points">1,940</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="board-note">Illustrative sample players and scores. This static leaderboard is for entertainment only.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">A few helpful answers</span>
+          <h2>Frequently asked questions.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>What is Viviwin Official?</summary>
+            <p>Viviwin Official is a friendly hub for casual indoor games, practical strategy guides, skill-based mini-games, and community updates.</p>
+          </details>
+          <details>
+            <summary>Are the games and guides free to enjoy?</summary>
+            <p>The guides and Color Reflex mini-game on this page are free to use. Any external app or service may have its own terms, so check those details before using it.</p>
+          </details>
+          <details>
+            <summary>Does Color Reflex save my score?</summary>
+            <p>No. Your score exists only in this browser page for the current round. It is not submitted or saved to a leaderboard.</p>
+          </details>
+          <details>
+            <summary>Is Viviwin about real-money gaming?</summary>
+            <p>No. Viviwin Official focuses on casual indoor games and skill-based entertainment. There are no real-money prizes or betting features on this page.</p>
+          </details>
+          <details>
+            <summary>How can I play responsibly?</summary>
+            <p>Keep play light, take breaks, and make room for other activities. This site is intended for adults aged 18 and over and is for entertainment only.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <div class="footer-brand">Vivi<span>win</span> Official</div>
+        <p class="footer-disclaimer">18+ Responsible Gaming &amp; Entertainment Only. Play for fun, take breaks, and enjoy responsibly.</p>
+      </div>
+      <div class="footer-right">Casual indoor games · Skill-based entertainment<br><span class="copyright">© <span id="year"></span> Viviwin Official</span></div>
+    </div>
+  </footer>
+
+  <dialog id="guide-dialog" aria-labelledby="guide-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <div><span class="eyebrow">A few ideas to try</span><h2 id="guide-title">Strategy guide</h2></div>
+        <button class="dialog-close" type="button" aria-label="Close strategy guide">×</button>
+      </div>
+      <p id="guide-intro"></p>
+      <ul class="guide-list" id="guide-list"></ul>
+    </div>
+  </dialog>
+
+  <script>
+    const guides = {
+      ludo: {
+        title: "Ludo",
+        intro: "A little planning can make every roll more interesting. Try these friendly reminders:",
+        tips: ["Bring more than one token into play so you have options.", "Use safe squares when a long move would leave a token exposed.", "Check how far each opponent is from your tokens before choosing a move."]
+      },
+      chess: {
+        title: "Chess",
+        intro: "Good chess habits start with a calm look at the whole board:",
+        tips: ["Develop your knights and bishops before moving the same piece repeatedly.", "Keep an eye on the center; it gives your pieces room to move.", "Before each move, check what your opponent could capture next."]
+      },
+      carrom: {
+        title: "Carrom",
+        intro: "Steady aim and a clear plan make for satisfying carrom:",
+        tips: ["Take a moment to line up your striker before each shot.", "Try gentle rebounds off the cushion when a direct line is blocked.", "Look for a follow-up position, not only the easiest coin to pocket."]
+      },
+      sudoku: {
+        title: "Sudoku",
+        intro: "Treat each puzzle as a series of small, satisfying deductions:",
+        tips: ["Scan rows, columns, and boxes for numbers with only one possible spot.", "Note candidates lightly and update them after every placement.", "If a move feels like a guess, pause and look for another pattern."]
+      }
+    };
+
+    const guideDialog = document.querySelector("#guide-dialog");
+    const guideTitle = document.querySelector("#guide-title");
+    const guideIntro = document.querySelector("#guide-intro");
+    const guideList = document.querySelector("#guide-list");
+    let lastGuideTrigger = null;
+
+    document.querySelectorAll("[data-guide]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const guide = guides[button.dataset.guide];
+        if (!guide) return;
+        lastGuideTrigger = button;
+        guideTitle.textContent = guide.title + " Strategy";
+        guideIntro.textContent = guide.intro;
+        guideList.replaceChildren(...guide.tips.map((tip) => {
+          const item = document.createElement("li");
+          item.textContent = tip;
+          return item;
+        }));
+        guideDialog.showModal();
+      });
+    });
+
+    document.querySelector(".dialog-close").addEventListener("click", () => guideDialog.close());
+    guideDialog.addEventListener("click", (event) => {
+      if (event.target === guideDialog) guideDialog.close();
+    });
+    guideDialog.addEventListener("close", () => lastGuideTrigger?.focus());
+
+    const zone = document.querySelector("#reflex-zone");
+    const zoneMessage = document.querySelector("#zone-message");
+    const zoneHint = document.querySelector("#zone-hint");
+    const scoreOutput = document.querySelector("#score");
+    const timeOutput = document.querySelector("#time");
+    const statusOutput = document.querySelector("#game-status");
+    const startButton = document.querySelector("#start-game");
+    let score = 0;
+    let secondsLeft = 20;
+    let gameRunning = false;
+    let signalIsActive = false;
+    let roundTimeout = null;
+    let timerInterval = null;
+
+    function showReadySignal() {
+      signalIsActive = false;
+      zone.classList.remove("go");
+      zone.classList.add("waiting");
+      zoneMessage.textContent = "Wait for green…";
+      zoneHint.textContent = "Tap only when the signal changes";
+      statusOutput.textContent = "Stay focused — your next signal is coming.";
+      roundTimeout = window.setTimeout(() => {
+        if (!gameRunning) return;
+        signalIsActive = true;
+        zone.classList.remove("waiting");
+        zone.classList.add("go");
+        zoneMessage.textContent = "TAP NOW!";
+        zoneHint.textContent = "Tap this panel as quickly as you can";
+        statusOutput.textContent = "Go! Tap the panel.";
+      }, 650 + Math.random() * 1050);
+    }
+
+    function finishGame() {
+      gameRunning = false;
+      signalIsActive = false;
+      window.clearTimeout(roundTimeout);
+      window.clearInterval(timerInterval);
+      zone.classList.remove("waiting", "go");
+      zoneMessage.textContent = "Round complete!";
+      zoneHint.textContent = "Your score: " + score + (score === 1 ? " reaction" : " reactions");
+      statusOutput.textContent = "Nice focus. Start another round whenever you're ready.";
+      startButton.disabled = false;
+      startButton.textContent = "Play again";
+    }
+
+    startButton.addEventListener("click", () => {
+      if (gameRunning) return;
+      score = 0;
+      secondsLeft = 20;
+      gameRunning = true;
+      scoreOutput.textContent = "0";
+      timeOutput.textContent = "20s";
+      startButton.disabled = true;
+      startButton.textContent = "Playing…";
+      showReadySignal();
+      timerInterval = window.setInterval(() => {
+        secondsLeft -= 1;
+        timeOutput.textContent = secondsLeft + "s";
+        if (secondsLeft <= 0) finishGame();
+      }, 1000);
+    });
+
+    zone.addEventListener("click", () => {
+      if (!gameRunning) return;
+      if (signalIsActive) {
+        score += 1;
+        scoreOutput.textContent = String(score);
+        window.clearTimeout(roundTimeout);
+        showReadySignal();
+      } else {
+        score = Math.max(0, score - 1);
+        scoreOutput.textContent = String(score);
+        statusOutput.textContent = "Too soon — wait for green. One point off.";
+        zone.classList.remove("waiting", "go");
+        zoneMessage.textContent = "Too soon!";
+        zoneHint.textContent = "Wait for the green signal";
+        signalIsActive = false;
+        window.clearTimeout(roundTimeout);
+        roundTimeout = window.setTimeout(showReadySignal, 550);
+      }
+    });
+
+    document.querySelector("#year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
